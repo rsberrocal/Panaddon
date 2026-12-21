@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Panaddon |cff00ccffLFG|r
+## Notes: Buscar grupo solo con la guild
+## Author: Rocho
+## Version: @project-version@
+## Dependencies: Panaddon
+
+init.lua

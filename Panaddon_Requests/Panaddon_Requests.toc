@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Panaddon |cff00ccffPeticiones|r
+## Notes: Tablón de objetos que necesitan los miembros
+## Author: Rocho
+## Version: @project-version@
+## Dependencies: Panaddon
+
+init.lua

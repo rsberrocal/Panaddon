@@ -1,0 +1,17 @@
+package-as: Panaddon
+
+move-folders:
+Panaddon/Panaddon: Panaddon
+Panaddon/Panaddon_Deathroll: Panaddon_Deathroll
+Panaddon/Panaddon_LFG: Panaddon_LFG
+Panaddon/Panaddon_Requests: Panaddon_Requests
+
+ignore:
+
+- spec
+- .github
+- .busted
+- .luacheckrc
+- .gitignore
+
+manual-changelog: CHANGELOG.md

@@ -1,0 +1,35 @@
+name: Release
+
+# Genera una nueva version para descargar en realease
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    uses: ./.github/workflows/ci.yml
+
+  package:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Empaquetar y publicar en GitHub Releases
+        uses: BigWigsMods/packager@v2
+        env:
+          GITHUB_OAUTH: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Guardar zip como artefacto
+        uses: actions/upload-artifact@v4
+        with:
+          name: Pandaddon-${{ github.ref_name }}
+          path: .release/*.zip
+          retention-days: 30

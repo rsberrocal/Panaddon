@@ -1,0 +1,30 @@
+name: Dev build
+
+# Genera un zip, para testing
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    uses: ./.github/workflows/ci.yml
+
+  build:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Empaquetar sin publicar
+        uses: BigWigsMods/packager@v2 #Packager de wow
+        with:
+          args: -d # genera zip
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Pandaddon-dev-${{ github.sha }}
+          path: .release/*.zip
+          retention-days: 7

@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Panaddon
+## Notes: Addons para la guild de La Panaderia (Core)
+## Author: Rocho
+## Version: @project-version@
+## SavedVariables: PanaddonDB
+
+init.lua
