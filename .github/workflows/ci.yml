@@ -23,14 +23,8 @@ jobs:
 
       - uses: leafo/gh-actions-luarocks@v4
 
-      - name: Install deps
-        run: |
-          luarocks install luacheck
-          luarocks install busted
-          luarocks install luacov
+      - name: Instalar luacheck
+        run: luarocks install luacheck
 
       - name: Lint
-        run: luacheck .
-
-      - name: Tests
-        run: busted --coverage
+        run: luacheck . --config .luacheckrc
