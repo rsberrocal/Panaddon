@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Panaddon |cff00ccffDeathroll|r
+## Notes: Minijuego de /roll: quien saca 1 pierde
+## Author: Rocho
+## Version: @project-version@
+## Dependencies: Panaddon
+
+init.lua
