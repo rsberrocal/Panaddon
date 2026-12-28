@@ -26,10 +26,3 @@ jobs:
         uses: BigWigsMods/packager@v2
         env:
           GITHUB_OAUTH: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Guardar zip como artefacto
-        uses: actions/upload-artifact@v4
-        with:
-          name: Pandaddon-${{ github.ref_name }}
-          path: .release/*.zip
-          retention-days: 30
