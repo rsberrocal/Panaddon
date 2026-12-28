@@ -1,10 +1,7 @@
 package-as: Panaddon
 
 move-folders:
-    Panaddon/Panaddon: Panaddon
-    Panaddon/Panaddon_DeathRoll: Panaddon_DeathRoll
-    Panaddon/Panaddon_LFG: Panaddon_LFG
-    Panaddon/Panaddon_Requests: Panaddon_Requests
+Panaddon/Panaddon: Panaddon
 
 ignore:
 

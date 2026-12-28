@@ -5,4 +5,14 @@
 ## Version: @project-version@
 ## SavedVariables: PanaddonDB
 
-init.lua
+# Core
+Core\init.lua
+
+# DeathRoll
+Modules\DeathRoll\init.lua
+
+# LFG
+Modules\LFG_Guild\init.lua
+
+# Requests
+Modules\Requests\init.lua

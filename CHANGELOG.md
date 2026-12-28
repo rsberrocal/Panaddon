@@ -1,6 +1,5 @@
-# Panaddon v0.0.1
+# Panaddon v0.0.2
 
 ## Novedades
 
-- Estructura inicial
-- 3 addons: DeathRoll, LFG y Requests
+- Refactor estructura
