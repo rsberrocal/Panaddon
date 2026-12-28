@@ -1,7 +1,7 @@
 package-as: Panaddon
 
 move-folders:
-Panaddon/Panaddon: Panaddon
+    Panaddon/Panaddon: Panaddon
 
 ignore:
 
